@@ -4,7 +4,7 @@
 
 [🌐 Portfolio Website](https://jakub-wisniewski.com)
 
-I build practical software at the intersection of backend engineering, data engineering, and machine learning. From web crawlers and RAG data pipelines to graph analytics on HPC and recommendation systems.
+I build practical software at the intersection of backend engineering, data engineering, and machine learning. From LLM and RAG systems and web crawlers to graph analytics on HPC and recommendation systems.
 
 Currently studying AI at FAU while working across industry and academia, with experience in enterprise IT, research computing (HPC), and real-world data projects.
 
@@ -15,7 +15,7 @@ Currently studying AI at FAU while working across industry and academia, with ex
 - 🎓 M.Sc. Artificial Intelligence @ FAU Erlangen-Nürnberg
 - 🎓 B.Sc. Data Science @ KU Eichstätt-Ingolstadt (thesis: detecting hallucinations in LLMs with semantic entropy)
 - 🏢 Working Student, IT Architecture Support @ Siemens
-- 🤖 Student Assistant @ KU: RAG chatbot crawler and HPC research support
+- 🤖 Student Assistant @ KU: data pipeline, content dashboard and evaluation for KU's live RAG chatbot, plus HPC research support
 - 🧠 Former Data Science Intern @ Kimball Electronics
 - 🏆 Hackathon Winner (Best Open Source) with KULTour
 - 🌍 Based in Germany/Poland
